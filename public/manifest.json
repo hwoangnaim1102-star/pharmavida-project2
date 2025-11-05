@@ -1,0 +1,21 @@
+{
+  "name": "Pharmavida Gestão",
+  "short_name": "Gestão",
+  "description": "Painel de Gestão do Administrador da Pharmavida",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#22c55e",
+  "icons": [
+    {
+      "src": "/logo192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/logo512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
